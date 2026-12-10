@@ -17,7 +17,7 @@ permalink: sentlife
 
 <details closed markdown="block">
   <summary>
-    Calling (13)
+    Calling (14)
   </summary>
 
 #### November 2020: Episode 24 [What are You Going to Do with Your Life with JD Greear](https://open.spotify.com/episode/0Dfe3GcFlkqYuhhSUIYn5Y?si=YWMVdKiQSRyXUqwNs9RmVQ){:target="_blank"}
@@ -45,6 +45,8 @@ permalink: sentlife
 #### August 2026: Episode 204 [Identifying the Savior Complex](https://open.spotify.com/episode/4VHCbMJLeUf8kL8uZk908m?si=eHaDCe0iRZybPzMBxMtE9Q){:target="_blank"}
 
 #### August 2026: Episode 205 [What Is the Missionary Call?](https://open.spotify.com/episode/7BGremXYS17At4ezeYfpAZ?si=Nou_YtNSTge5WML2Zy8wPA){:target="_blank"}
+
+#### December 2026: Episode 219 [What We Wish We Knew Before Going to the Mission Field](https://open.spotify.com/episode/3TzhdynWidPKb2IbvRFFRd){:target="_blank"}
 
 ---
 
@@ -193,7 +195,7 @@ permalink: sentlife
  
 <details closed markdown="block">
   <summary>
-    Church Planting (10)
+    Church Planting (11)
   </summary>
 
 #### August 2020: Episode 12 [House Church Matters](https://open.spotify.com/episode/5aET3hk30LE69WuZ4evfPI?si=WMx0P1bvSvmW8eicdmIsbQ){:target="_blank"}
@@ -217,6 +219,8 @@ permalink: sentlife
 #### September 2026: Episode 209 [Beans, Bruins, and Bunker Hill: Church Planting in the Heart of New England with Jon Chasteen](https://open.spotify.com/episode/5CTvesQGS6vMairzk8sz4C?si=z7grbi7kR_aJjBTz6DwrhA){:target="_blank"}
 
 #### September 2026: Episode 210 [When the Next Gen Helps Plant Churches](https://open.spotify.com/episode/48u6VLRFRH7cfzU5G45is6){:target="_blank"}
+
+#### November 2026: Episode 218 [Are We Mistaking Sheep Shuffling for Church Growth?](https://open.spotify.com/episode/3kZ0Elg7dPjWSP0NHQfPB7){:target="_blank"}
 
 ---
 
@@ -589,7 +593,7 @@ permalink: sentlife
 
 <details closed markdown="block">
   <summary>
-    Misc (15)
+    Misc (16)
   </summary>
 
 #### August 2020: Episode 13 [Gentrification](https://open.spotify.com/episode/2o0NveJuwFNbqFMwzp24Ht?si=BzlWX6r_QfuCc-j2xzKeMg\){:target="_blank"}
@@ -621,6 +625,8 @@ permalink: sentlife
 #### February 2025: Episode 142 [You Don't Want to Miss This Season of The Sent Life!](https://open.spotify.com/episode/5H3fvSocBDnw4c3pxfjQ1W?si=RPYTk59BSpy5egbu9JgyUg){:target="_blank"}
 
 #### July 2026: Episode 200 [Our 200th Episode! Answering Questions from Returned Journeymen](https://open.spotify.com/episode/66vcFhY2wQZqZpUR7joXHT){:target="_blank"}
+
+#### December 2026: Episode 220 [Great Commission Disciplines: Philosophy with Dr. Ben Holloway](https://open.spotify.com/episode/6Eie1b9yog2C2Cr8x3JpwX){:target="_blank"}
 
 ---
 
