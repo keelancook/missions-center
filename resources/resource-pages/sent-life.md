@@ -168,7 +168,7 @@ permalink: sentlife
 
 <details closed markdown="block">
   <summary>
-    Discipleship (9)
+    Discipleship (10)
   </summary>
 
 #### October 2021: Episode 51 [Using Bible in Disciple-Making](https://open.spotify.com/episode/2tZcQEynY2xmSfsCnJGZo8?si=vgL-h6J1SaqVIADjA5cxGw){:target="_blank"}
