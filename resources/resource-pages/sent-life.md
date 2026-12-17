@@ -189,6 +189,8 @@ permalink: sentlife
 
 #### September 2025: Episode 162 [Why the Next Generation Is Returning to Church with Keelan Cook and Scott Hildreth](https://open.spotify.com/episode/6MRS2pk6dtPMkCqYH3mcYb?si=PEFUeH5hQWykdBwrgOvCog){:target="_blank"}
 
+#### December 2026: Episode 221 [Teaching Them to Obey: What Does It Mean to Make Disciples?](https://open.spotify.com/episode/30HwSiX1jp8s70yHggRwM0){:target="_blank"}
+
 ---
 
 </details>
